@@ -302,29 +302,16 @@
         padding: 76px 64px 64px;
       }
 
+      /* Same footprint the hero hexagon occupied: right edge, vertically centred */
       .hero-bg {
         position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        width: 100%;
-        height: 100%;
-        object-fit: cover;
-        object-position: center right;
+        right: -60px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 520px;
+        height: 450px;
+        object-fit: contain;
         z-index: 0;
-      }
-
-      /* Veil keeps the banner dark enough for the white type to stay legible */
-      .hero::after {
-        content: "";
-        position: absolute;
-        top: 0;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        background: linear-gradient(90deg, rgba(24, 24, 24, .95) 0%, rgba(24, 24, 24, .86) 42%, rgba(24, 24, 24, .5) 100%);
-        z-index: 1;
       }
 
       .hero > *:not(.hero-bg) {
@@ -1529,8 +1516,8 @@
           font-size: 32px;
         }
 
-        .hero::after {
-          background: linear-gradient(180deg, rgba(24, 24, 24, .92) 0%, rgba(24, 24, 24, .84) 100%);
+        .hero-bg {
+          width: 340px;
         }
       }
 
